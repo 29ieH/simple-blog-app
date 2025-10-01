@@ -1,0 +1,11 @@
+{
+  "nav":{
+    "home":"Trang chủ",
+    "about":"Giới thiệu"
+  },
+  "title":"Blog của tôi",
+  "languages":{
+    "en":"Tiếng Anh",
+    "vi":"Tiếng Việt"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  },
+  "title": "My Blog",
+  "languages": {
+    "en": "English",
+    "vi": "Vietnamese"
+  }
+}
